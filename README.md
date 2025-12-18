@@ -90,14 +90,14 @@ ahmethsnl/
 │   ├── cpp_02/       (80/100)  - Inheritance and polymorphism.
 │   ├── cpp_03/       (80/100)  - Advanced OOP concepts.
 │   ├── cpp_04/       (80/100)  - Polymorphism and abstract classes.
-│   ├── cpp_05/       (?/100)   - Exceptions.
-│   ├── cpp_06/       (?/100)   - Casts, Serialization, TypeInfo, Containers.
-│   ├── cpp_07/       (?/100)   - Templates, Iterators, Algorithms.
-│   ├── cpp_08/       (?/100)   - More STL, MutantStack, EasyFind, Span.
-│   ├── cpp_09/       (?/100)   - Advanced STL usage and algorithms.
+│   ├── cpp_05/       (100/100) - Exceptions.
+│   ├── cpp_06/       (100/100) - Casts, Serialization, TypeInfo, Containers.
+│   ├── cpp_07/       (100/100) - Templates, Iterators, Algorithms.
+│   ├── cpp_08/       (100/100) - More STL, MutantStack, EasyFind, Span.
+│   ├── cpp_09/       (100/100) - Advanced STL usage and algorithms.
 ├── cub3d/            (100/100) - A basic raycasting engine.
 ├── 42-IRC/           (100/100) - Modern C++98 IRC server.
-├── 42-Inception/     (?/100)   - Docker-based infrastructure and service orchestration project.
+├── 42-Inception/     (100/100) - Docker-based infrastructure and service orchestration project.
 ├── Game-of-Life/     (SUCCESS) - Personal - C.
 ├── BSQ/              (SUCCESS) - Largest square algorithm in a map.
 ├── wesa_shell/                 - Personal - BASH.
